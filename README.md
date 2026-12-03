@@ -70,7 +70,7 @@ A global hotkey (`Ctrl+Alt+Space`) opens an assistant that organizes files, inst
 
 ## 🔭 Right now
 
-- 🤖 **[My_AI](https://github.com/gonicolas12/My_AI) v9.2.0** is out : every file opens in a preview, in the app, on your phone and in VS Code, and the memory now takes whole documents and folders
+- 🤖 **[My_AI](https://github.com/gonicolas12/My_AI) v9.3.0** is out : MCP servers plug in from a menu, local or remote with a sign-in to your account, and the chat asks before a tool that can change something. A conversation's first answer also starts sooner
 - 🖥️ **[My_OS](https://github.com/gonicolas12/My_OS) v1.11** is out : a security release of the ISO. It no longer listens to anything on the network, and its packages are those of November 29
 - 📊 Building **data automation pipelines** with n8n, Power Automate and Python
 - 🧠 Going deeper into **AI engineering** : RAG, MCP, orchestration patterns (ReAct, Plan & Execute)
