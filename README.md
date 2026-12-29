@@ -71,7 +71,7 @@ A global hotkey (`Ctrl+Alt+Space`) opens an assistant that organizes files, inst
 ## 🔭 Right now
 
 - 🤖 **[My_AI](https://github.com/gonicolas12/My_AI) v9.4.0** is out : skills, reusable know-how in the open SKILL.md format. My_AI applies one on its own when a request matches it, reads its files and runs its scripts with your approval at each run, in the chat and in VS Code
-- 🖥️ **[My_OS](https://github.com/gonicolas12/My_OS) v1.14** is out : a security update of the ISO, with the packages of December 20 and the Linux fix for "Dirty Wrap". It also protects against forged messages : when a file, the screen or a command's output contains the local model's own control tokens, My_OS defuses them before the model reads them
+- 🖥️ **[My_OS](https://github.com/gonicolas12/My_OS) v1.15** is out : a security update of the ISO, with the packages of December 28 and the fix for a Vim flaw that ran commands hidden in an opened file. In cloud mode, you now choose the Claude model and its effort in the popup, and computer control asks before pressing buttons it could miss until now, such as an image button "Delete"
 - 📊 Building **data automation pipelines** with n8n, Power Automate and Python
 - 🧠 Going deeper into **AI engineering** : RAG, MCP, orchestration patterns (ReAct, Plan & Execute)
 
